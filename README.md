@@ -7,4 +7,3 @@ Projeto simples utilizando Programação Orientada a Objetos(POO)
 - Desenho de tabela
 - Criação de players
 - Criação de inimigos
-
